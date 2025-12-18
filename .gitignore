@@ -93,6 +93,10 @@ paket-files/
 *.sqlite
 *.sqlite3
 
+# IdentityServer
+keys/
+diagnostics/
+
 # Xcode Build Artifacts
 **/build/
 **/DerivedData/
